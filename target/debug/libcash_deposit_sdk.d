@@ -1,0 +1,1 @@
+/Users/simoncoles/code/exercism/rust/list-ops/cash_deposit_sdk/target/debug/libcash_deposit_sdk.rlib: /Users/simoncoles/code/exercism/rust/list-ops/cash_deposit_sdk/src/client.rs /Users/simoncoles/code/exercism/rust/list-ops/cash_deposit_sdk/src/lib.rs /Users/simoncoles/code/exercism/rust/list-ops/cash_deposit_sdk/src/models.rs
